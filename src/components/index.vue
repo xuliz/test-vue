@@ -32,7 +32,7 @@
 </script>
 <style>
     .top{height:120px;border-bottom:1px solid gray;text-align: center;line-height:120px;
-      font-size:30px;font-weight:bold;background: green;color:aliceblue;}
+      font-size:30px;font-weight:bold;background: yellow;color:#333;}
     .menu{width:1000px;height:100px;background-color: lightgray;margin:5px auto;}
     .menu a{display: block;float:left;height:30px;padding-left:10px;padding-right:10px;text-align: center;
       line-height: 30px;text-decoration: none;}
