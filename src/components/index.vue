@@ -1,5 +1,6 @@
 <template>
     <div class="top">唐诗欣赏</div>
+    <div>Hello World</div>
     <div class="menu">
         <!-- 声明路由链接 ，通过传递to来指定链接-->
         <router-link to="/hxos?author=贺知章">回乡偶书</router-link>
